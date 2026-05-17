@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Business Funding Readiness Score - chiefsbs.com</title>
+<meta name="description" content="The free 10-12 question Business Funding Readiness Score that routes you to the right curriculum tier. Educational content only. Outcomes vary.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="The Business Funding Readiness Score - chiefsbs.com">
+<meta property="og:description" content="Free 10-12 question diagnostic. Returns Too Early, Foundation-Building, Mentorship-Ready, or Advanced-Operator. Routes to the right next step.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://andrei170.github.io/chiefsbs-landing/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--bg-deep:#050506;--bg-elev:#0e0e10;--bg-card:rgba(20,20,24,0.7);--accent:#d4af37;--accent-bright:#ecc88a;--text-primary:#ece9e3;--text-secondary:#a09c93;--text-muted:#6c685f;--border:rgba(212,175,55,0.18);--border-strong:rgba(212,175,55,0.45);--accent-soft:rgba(212,175,55,0.08);--risk-red:#dc4040;--risk-soft:rgba(220,64,64,0.08)}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg-deep);color:var(--text-primary);line-height:1.65;overflow-x:hidden}
+  body::before{content:'';position:fixed;inset:0;background:radial-gradient(circle at 10% 0%,rgba(212,175,55,0.07),transparent 50%),radial-gradient(circle at 90% 100%,rgba(212,175,55,0.05),transparent 50%);pointer-events:none;z-index:0}
+  .container{max-width:1100px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  .container-narrow{max-width:780px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-0.01em;line-height:1.15}
+  nav{position:fixed;top:0;left:0;right:0;padding:16px 0;background:rgba(5,5,6,0.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);z-index:100}
+  .nav-inner{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;padding:0 28px}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;letter-spacing:0.04em}
+  .nav-cta{padding:10px 22px;background:var(--accent);color:var(--bg-deep);border-radius:2px;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none}
+  .nav-cta:hover{background:var(--accent-bright)}
+  .hero{padding:130px 0 50px;text-align:center}
+  .eyebrow{display:inline-block;padding:8px 18px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent-bright);margin-bottom:28px}
+  .hero h1{font-size:clamp(38px,5.5vw,64px);line-height:1.08;margin:0 auto 20px;max-width:880px;text-align:center;text-wrap:balance}
+  .hero h1 em{color:var(--accent);font-style:italic;font-weight:400}
+  .hero-sub{font-size:18px;color:var(--text-secondary);max-width:680px;margin:0 auto 32px;line-height:1.65;text-align:center;text-wrap:pretty}
+  .hero-meta{text-align:center;margin:0 auto 36px;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-muted)}
+  .hero-meta span{margin:0 14px}
+  .cta-primary{display:inline-block;padding:18px 44px;background:var(--accent);color:var(--bg-deep);border-radius:3px;font-size:14px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none;transition:all 0.3s ease;box-shadow:0 12px 30px rgba(212,175,55,0.25)}
+  .cta-primary:hover{background:var(--accent-bright);transform:translateY(-2px)}
+  .cta-wrap{text-align:center}
+  section{padding:80px 0}
+  .section-eyebrow{font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px;text-align:center}
+  .section-title{font-size:clamp(32px,4.5vw,52px);margin-bottom:18px;text-align:center;line-height:1.12}
+  .section-title em{color:var(--accent);font-style:italic;font-weight:400}
+  .section-intro{font-size:17px;color:var(--text-secondary);max-width:680px;margin:0 auto 56px;line-height:1.65;text-align:center}
+  .section-intro em{color:var(--accent);font-style:italic}
+  .who-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;max-width:1080px;margin:0 auto}
+  @media(max-width:880px){.who-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.who-grid{grid-template-columns:1fr}}
+  .who-card{padding:32px 24px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px}
+  .who-card .num{font-family:'Cormorant Garamond',serif;font-size:42px;color:var(--accent);font-weight:600;line-height:1;margin-bottom:12px}
+  .who-card h3{font-size:19px;margin-bottom:12px;color:var(--text-primary)}
+  .who-card p{color:var(--text-secondary);font-size:14px;line-height:1.7}
+  .pillar-list{max-width:880px;margin:0 auto}
+  .pillar{padding:36px 32px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;margin-bottom:18px}
+  .pillar .pillar-num{font-family:'Cormorant Garamond',serif;font-size:14px;color:var(--accent);text-transform:uppercase;letter-spacing:0.16em;margin-bottom:10px;font-weight:600}
+  .pillar h3{font-size:26px;margin-bottom:14px;color:var(--text-primary)}
+  .pillar .outcome{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--accent-bright);font-style:italic;line-height:1.4;margin-bottom:14px}
+  .pillar p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .founder-block{display:flex;flex-direction:column;gap:36px;max-width:880px;margin:0 auto;align-items:center}
+  .founder-text{width:100%;text-align:left}
+  .founder-text .name-loc{font-size:13px;color:var(--accent);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:14px}
+  .founder-text h3{font-size:32px;margin-bottom:18px}
+  .founder-text .key-quote{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--text-primary);font-style:italic;line-height:1.4;margin-bottom:24px;padding:18px 22px;border-left:3px solid var(--accent);background:var(--accent-soft)}
+  .founder-text .key-quote em{color:var(--accent);font-style:italic}
+  .founder-text p{color:var(--text-secondary);font-size:15px;line-height:1.75;margin-bottom:14px}
+  .founder-text .key-statement{font-weight:600;color:var(--text-primary);font-size:16px;margin:18px 0;line-height:1.6}
+  .founder-text ul{list-style:none;padding:0;margin:18px 0 0 0}
+  .founder-text li{padding:6px 0;color:var(--text-secondary);font-size:14px;border-bottom:1px solid var(--border)}
+  .founder-text li:last-child{border-bottom:0}
+  .founder-text li::before{content:"\00B7";color:var(--accent);margin-right:10px;font-weight:bold}
+  .founder-text .trust-badge{display:inline-block;margin-top:20px;padding:8px 14px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:12px;color:var(--accent-bright);letter-spacing:0.08em}
+  .receipts-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1080px;margin:0 auto}
+  @media(max-width:760px){.receipts-wall{grid-template-columns:1fr}}
+  .receipt{padding:28px 24px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;font-style:italic;color:var(--text-secondary);font-size:14px;line-height:1.65}
+  .receipt .name{display:block;margin-top:14px;font-style:normal;color:var(--accent);font-size:13px;letter-spacing:0.06em;font-weight:600}
+  .receipts-note{text-align:center;margin-top:36px;font-size:13px;color:var(--text-muted);font-style:italic;max-width:680px;margin-left:auto;margin-right:auto;line-height:1.7}
+  .faq{max-width:780px;margin:0 auto}
+  .faq-item{padding:26px 0;border-bottom:1px solid var(--border)}
+  .faq-item h3{font-size:20px;margin-bottom:12px;color:var(--text-primary);text-align:left}
+  .faq-item p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .form-frame{max-width:680px;margin:0 auto;padding:40px;border:1px solid var(--border-strong);border-radius:6px;background:var(--bg-elev);box-shadow:0 30px 80px rgba(0,0,0,0.5)}
+  .form-frame h3{font-size:26px;margin-bottom:8px;text-align:center}
+  .form-frame p{color:var(--text-secondary);font-size:14px;text-align:center;margin-bottom:24px}
+  .form-placeholder{padding:80px 20px;border:1px dashed var(--border-strong);border-radius:4px;text-align:center;color:var(--text-muted);font-style:italic;font-size:14px;line-height:1.7;background:linear-gradient(135deg,rgba(212,175,55,0.04),transparent)}
+  .final-cta-section{text-align:center;padding:100px 0}
+  .final-cta-section h2{font-size:clamp(32px,4vw,46px);margin-bottom:24px;max-width:780px;margin-left:auto;margin-right:auto}
+  .final-cta-section h2 em{color:var(--accent);font-style:italic;font-weight:400}
+  .final-cta-section p{font-size:17px;color:var(--text-secondary);max-width:580px;margin:0 auto 36px;line-height:1.65}
+  .final-cta-section .tagline{margin-top:48px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:var(--text-primary)}
+  .application-note{font-size:13px;color:var(--text-muted);margin-top:18px;letter-spacing:0.06em;font-style:italic}
+  .risk-callout{margin:40px auto 0;padding:22px 24px;max-width:780px;background:var(--risk-soft);border-left:3px solid var(--risk-red);border-radius:2px;line-height:1.7}
+  .risk-callout .risk-label{display:block;font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#ff7a7a;margin-bottom:8px;font-weight:700}
+  .risk-callout p{color:#e2b5b5;font-size:14px;margin:0;line-height:1.7}
+  footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;color:var(--text-muted);font-size:13px}
+  footer .footer-meta{font-size:12px;letter-spacing:0.04em}
+  footer .footer-disclaimer{margin-top:14px;font-size:11px;color:var(--text-muted);font-style:italic;max-width:780px;margin:14px auto 0;line-height:1.6}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <div class="logo">Business Funding Readiness Score</div>
+    <a href="#score" class="nav-cta">Take The Score</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <div class="eyebrow">The Business Funding Readiness Score &middot; chiefsbs.com</div>
+    <h1>Take the four-minute score <em>before you make a curriculum buy decision.</em></h1>
+    <p class="hero-sub">10 to 12 questions. Returns Too Early, Foundation-Building, Mentorship-Ready, or Advanced-Operator, plus a 3-line bottleneck readout. Free. Routes you to the right next step.</p>
+    <p class="hero-meta"><span>Free</span>&middot;<span>Four Minutes</span>&middot;<span>Email-Captured</span>&middot;<span>Educational Scope</span></p>
+    <div class="cta-wrap"><a href="#score" class="cta-primary">Take The Score</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-eyebrow">Who The Score Routes To</div>
+    <h2 class="section-title">Four readiness bands. <em>One score.</em></h2>
+    <p class="section-intro">The score is calibrated against the four bands the curriculum is built around. Each band gets a different next step.</p>
+    <div class="who-grid">
+      <div class="who-card">
+        <div class="num">01</div>
+        <h3>Too Early</h3>
+        <p>You are at the start of the foundation work. The score routes you to the free training that handles the foundation. The curriculum buy is not the next step yet.</p>
+      </div>
+      <div class="who-card">
+        <div class="num">02</div>
+        <h3>Foundation-Building</h3>
+        <p>You are at the start of the documentation and credit readiness curve. The entry tier of the curriculum is calibrated for you.</p>
+      </div>
+      <div class="who-card">
+        <div class="num">03</div>
+        <h3>Mentorship-Ready</h3>
+        <p>You have the foundation in place. The mid-tier of the curriculum is the next step. The mentorship-track onboarding sequence follows the buy.</p>
+      </div>
+      <div class="who-card">
+        <div class="num">04</div>
+        <h3>Advanced-Operator</h3>
+        <p>You have the mentorship work behind you. The operator tier is what comes next. Application-gated. Manual review within 48 hours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(212,175,55,0.04),transparent)">
+  <div class="container">
+    <div class="section-eyebrow">What The Score Surfaces</div>
+    <h2 class="section-title">Four readouts. <em>One next step.</em></h2>
+    <p class="section-intro">The score does the diagnostic. The readout names the bottlenecks. The recommendation routes you to the right next step.</p>
+
+    <div class="pillar-list">
+      <div class="pillar">
+        <div class="pillar-num">Readout One &middot; The Readiness Band</div>
+        <h3>Where you sit today against the curriculum's calibration.</h3>
+        <p class="outcome">A clear band assignment. Not a generic pass / fail. A specific band with a specific recommended next step.</p>
+        <p>Time in business, revenue band, personal credit band, business credit established, EIN age, documentation readiness, capital need band, current lender relationships, prior coach experience, and exit goal feed into the band assignment. The band tells you whether the curriculum is the next buy or whether the foundation work comes first.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Readout Two &middot; The Three Bottlenecks</div>
+        <h3>The three specific items that gate your next step.</h3>
+        <p class="outcome">Not a generic "build credit" line. Three specific bottlenecks calibrated to the answers you gave.</p>
+        <p>The readout names the three biggest items on your file that the lender's underwriting standards would surface first. The items are educational, not predictive. The underwriter still decides.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Readout Three &middot; The Recommended Track</div>
+        <h3>The curriculum track that matches your band.</h3>
+        <p class="outcome">Too Early routes to free training only. Foundation, Mentorship, Operator route to the right curriculum tier.</p>
+        <p>The recommendation is the routing, not a buy push. If the band is Too Early, the recommendation is the free training. The curriculum-buy CTA only surfaces when the band warrants it.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">Readout Four &middot; The Risk + Scope Reset</div>
+        <h3>What the curriculum teaches and what the lender decides.</h3>
+        <p class="outcome">The educational-scope statement is on the readout, not buried.</p>
+        <p>The curriculum is education. The underwriter is the gate. Outcomes vary based on creditworthiness, documentation completeness, and the specific lender's underwriting standards. This is on every readout, not hidden in a footer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-eyebrow">About The Educator</div>
+    <h2 class="section-title">The educator behind chiefsbs.com, <em>and the team behind the curriculum.</em></h2>
+    <div class="founder-block">
+      <div class="founder-text">
+        <div class="name-loc">Mr. Brown &middot; @chiefsbs &middot; Educator, Business Credit + Funding Readiness Curriculum</div>
+        <h3>About Mr. Brown</h3>
+        <div class="key-quote">"The curriculum teaches the buyer how the underwriter reads the file. <em>The underwriter still decides the outcome.</em>"</div>
+        <p>Mr. Brown is the educator on the chiefsbs.com curriculum on business credit, documentation readiness, and the funding-readiness work the buyer is responsible for. The curriculum scope is education on how to build the credit profile and the documentation the independent lender's underwriting standards reward.</p>
+        <p class="key-statement">The curriculum is the map. The buyer's work is the execution. The independent lender's underwriting is the gate.</p>
+        <ul>
+          <li>~804K Instagram followers (@chiefsbs)</li>
+          <li>Active YouTube channel (@CHIEFSBS)</li>
+          <li>Educational curriculum on business credit and business funding readiness</li>
+          <li>Educator-on-camera across the IG and YouTube surfaces</li>
+        </ul>
+        <span class="trust-badge">Educational Scope &middot; Business Credit + Funding Readiness Curriculum</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(212,175,55,0.04),transparent)">
+  <div class="container">
+    <div class="section-eyebrow">A Note On Receipts</div>
+    <h2 class="section-title">Named alumni only. <em>Educational outcomes only.</em></h2>
+    <p class="section-intro">The receipts below are placeholders for the named-alumni wall. Real consent-cleared, named-alumni educational outcomes swap in on day 1 of the install. No anonymous receipts. No funding-outcome claims.</p>
+    <div class="receipts-wall">
+      <div class="receipt">"Walked the documentation readiness checklist. EIN aging, business banking history, tax filings all in order before the curriculum even got to the lender outreach module."<span class="name">- Foundation-Track alumna placeholder</span></div>
+      <div class="receipt">"The personal vs business credit separation module reset how I was carrying lines. Cleaned up the personal side before the business side got built."<span class="name">- Mentorship-Track alumnus placeholder</span></div>
+      <div class="receipt">"The lender outreach walkthrough is the module that maps the underwriter conversation. The discipline on the file presentation made the lender meeting straightforward."<span class="name">- Operator-Track alumnus placeholder</span></div>
+    </div>
+    <p class="receipts-note">Placeholder receipts. Real consent-cleared named-alumni educational-outcome receipts swap in on day 1 of the install. No funding-outcome claims. Outcomes vary by buyer inputs and independent lender decisions.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-eyebrow">FAQ</div>
+    <h2 class="section-title">Common questions, <em>before you take the score.</em></h2>
+    <div class="faq">
+      <div class="faq-item"><h3>Is the score free?</h3><p>Yes. The score is free. The email is captured at the end of the score so the readout and the recommended next step can be sent.</p></div>
+      <div class="faq-item"><h3>What does the curriculum actually teach?</h3><p>How business credit works at the underwriting level. How to separate personal and business credit. How to build the documentation readiness work the lender's underwriting standards reward. How to walk the lender outreach conversation. Educational scope only.</p></div>
+      <div class="faq-item"><h3>Will the curriculum get me funded?</h3><p>No. The curriculum teaches the buyer. The underwriting decision sits with the independent lender. Outcomes depend on creditworthiness, time in business, revenue evidence, documentation completeness, and the lender's underwriting standards at the time of the application. Anyone in the funding-education category claiming to guarantee a funding outcome is overstating the curriculum.</p></div>
+      <div class="faq-item"><h3>What is the investment for the curriculum?</h3><p>The score routes you to the right tier. The tier surfaces the investment on the recommendation page. The curriculum is priced in a premium range across the tiers, application-based at the operator tier.</p></div>
+      <div class="faq-item"><h3>What if the score says Too Early?</h3><p>The recommendation is the free training. No curriculum buy. The free training handles the foundation work. Come back to the score after the foundation work is in place.</p></div>
+      <div class="faq-item"><h3>What if I am Advanced-Operator?</h3><p>The application is the next step. Application-gated. Manual review within 48 hours. The application surfaces the operator-tier investment.</p></div>
+      <div class="faq-item"><h3>How long does the score take?</h3><p>Four minutes. 10 to 12 questions. The readout arrives by email immediately.</p></div>
+      <div class="faq-item"><h3>What happens with the email?</h3><p>The email is used to send the readout, the routing recommendation, and the readiness-band-appropriate follow-up. Unsubscribe at any time.</p></div>
+      <div class="faq-item"><h3>Is this financial advice?</h3><p>No. The curriculum is educational content. Not financial, legal, or tax advice. Funding eligibility depends on creditworthiness and underwriting standards of independent lenders. Outcomes vary.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="score" style="background:linear-gradient(180deg,transparent,rgba(212,175,55,0.04),transparent)">
+  <div class="container-narrow">
+    <div class="section-eyebrow">Take The Score</div>
+    <h2 class="section-title">Take the four-minute score.</h2>
+    <p class="section-intro">10 to 12 questions. Readout emailed immediately. Routes you to the right next step.</p>
+    <div class="form-frame">
+      <h3>Business Funding Readiness Score</h3>
+      <p>Four minutes. Readout emailed immediately.</p>
+      <div class="form-placeholder">Scorecard embed swaps in on day 1 of the install. Typeform / Tally / GHL surveys are the build options. Question logic and routing rules lock with Mr. Brown's team on kickoff.</div>
+    </div>
+    <p style="text-align:center;margin-top:24px;font-size:13px;color:var(--text-muted)">Or book a working session with Andrei (AG1) directly: <a href="https://calendly.com/ag-copy/call-with-andrei" style="color:var(--accent)">calendly.com/ag-copy/call-with-andrei</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="risk-callout">
+      <span class="risk-label">Regulated-Finance Disclaimer</span>
+      <p>Educational content only. Not financial, legal, or tax advice. Outcomes vary. Funding eligibility depends on creditworthiness and underwriting standards of independent lenders.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container-narrow">
+    <div class="final-cta-section">
+      <h2>Take the score <em>before you make the curriculum buy decision.</em></h2>
+      <p>Four minutes. Free. Routes you to the right next step. If the score says Too Early, the recommendation is the free training. If the score says Foundation, Mentorship, or Operator, the recommendation routes to the right curriculum tier.</p>
+      <div class="cta-wrap"><a href="#score" class="cta-primary">Take The Score</a></div>
+      <p class="application-note">Four-minute score &middot; Readout emailed immediately</p>
+      <p class="tagline">The curriculum is the map. The work is yours. The underwriter is the gate.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p class="footer-meta">Business Funding Readiness Score &middot; chiefsbs.com &middot; 2026</p>
+    <p class="footer-disclaimer">Educational content only. Not financial, legal, or tax advice. Outcomes vary. Funding eligibility depends on creditworthiness and underwriting standards of independent lenders. Sample landing page built by AG1 Consulting in AG1 brand colours. Brand colours and copy lock with Mr. Brown's team on day one of the install.</p>
+  </div>
+</footer>
+</body>
+</html>
